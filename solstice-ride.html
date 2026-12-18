@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14273d">
+<meta name="description" content="The December 12 Solstice Ride is postponed.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>The Solstice Ride | Team Midlife Crisis</title>
+<style>
+:root{--navy:#14273d;--red:#df4a3c;--orange:#f17b43;--yellow:#f5bd44;--line:#d9e0e6;--paper:#fff;--muted:#415369}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--navy);font:1rem/1.6 Arial,Helvetica,sans-serif}
+[hidden]{display:none!important}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid #155eb3;outline-offset:4px}
+.wrap{width:min(100% - 2.5rem,68rem);margin-inline:auto}
+header .wrap{min-height:5rem;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.logo{display:block;width:clamp(132px,22vw,174px);height:auto}
+.home{font-weight:700;font-size:.9375rem}
+.stripes{height:.45rem;background:linear-gradient(90deg,var(--red) 33.33%,var(--orange) 33.33% 66.67%,var(--yellow) 66.67%)}
+.hero{padding:clamp(3.5rem,8vw,7rem) 0 clamp(3rem,7vw,5.5rem);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(2rem,8vw,7rem);align-items:center}
+.kicker{margin:0 0 1rem;text-transform:uppercase;font-weight:800;font-size:.875rem;letter-spacing:.15em}
+h1,h2,h3,p{margin:0}
+h1,h2{font-weight:900;line-height:1.02;letter-spacing:-.055em;text-wrap:balance}
+h1{font-size:clamp(3.25rem,8.6vw,7.5rem);margin-bottom:1.35rem}
+h1 span{display:block}
+h2{font-size:clamp(2.1rem,4.6vw,3.65rem);margin-bottom:1.4rem}
+p+p{margin-top:1rem}
+.lead{max-width:37rem;font-size:clamp(1.125rem,2.3vw,1.4rem);line-height:1.5}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.button{display:inline-flex;align-items:center;justify-content:center;border:2px solid var(--navy);border-radius:6px;background:var(--navy);color:white;font:inherit;font-weight:800;text-decoration:none;padding:.75rem 1.15rem;min-height:3rem;cursor:pointer}
+.button:hover{background:#284360;border-color:#284360}
+.button:disabled{opacity:.65;cursor:wait}
+.button.alt{background:white;color:var(--navy)}
+.button.alt:hover{background:#eef2f5}
+.ride-card{position:relative;overflow:hidden;background:var(--navy);color:white;border-radius:14px;padding:clamp(1.6rem,4vw,2.7rem);box-shadow:8px 8px 0 var(--yellow)}
+.ride-card::before{display:block;content:"";width:4.25rem;height:.45rem;background:linear-gradient(90deg,var(--red) 33.33%,var(--orange) 33.33% 66.67%,var(--yellow) 66.67%);margin-bottom:1.6rem}
+.ride-card .kicker{color:var(--yellow)}
+.ride-card time{font-weight:900;font-size:clamp(1.6rem,3.5vw,2.5rem);line-height:1.16;display:block;margin-bottom:.75rem}
+.ride-card p+p{margin-top:.4rem}
+.section{padding:clamp(2.75rem,6vw,5.5rem) 0;border-top:1px solid var(--line)}
+.reading{max-width:45rem}
+.faq h3{font-size:1.05rem;line-height:1.3;margin-bottom:.4rem}
+.faq div+div{margin-top:1.4rem}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2.75rem,7vw,6rem)}
+.soft{background:#f5f7f9}
+.ride-list{padding-left:1.3rem;margin:0}
+.ride-list li+li{margin-top:.65rem}
+.ride-list li::marker{color:#a83229}
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin:1.7rem 0}
+.level{border:1px solid var(--line);border-top:4px solid var(--red);border-radius:8px;padding:1.15rem}
+.level:nth-child(3n+2){border-top-color:var(--orange)}
+.level:nth-child(3n){border-top-color:var(--yellow)}
+.level h3{font-size:1.05rem;line-height:1.3;margin-bottom:.4rem}
+.claim-wrap{display:grid;grid-template-columns:1fr 1.25fr;align-items:start;gap:clamp(1.5rem,7vw,5rem)}
+form{background:white;border:1px solid var(--line);border-radius:12px;padding:clamp(1rem,3vw,1.8rem)}
+form .fields{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+label{display:block;font-weight:700}
+.wide{grid-column:1/-1}
+input:not([type=checkbox]),select{display:block;width:100%;min-width:0;min-height:3rem;margin-top:.3rem;padding:.6rem .75rem;border:1px solid #718195;border-radius:5px;background:white;color:var(--navy);font:inherit;font-weight:400}
+select{appearance:none;padding-right:2.3rem;background-image:linear-gradient(45deg,transparent 50%,var(--navy) 50%),linear-gradient(135deg,var(--navy) 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+.check{display:flex;gap:.6rem;align-items:baseline}
+.check input{width:1.05rem;height:1.05rem;flex:none;accent-color:var(--navy)}
+.trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+form .button{margin-top:1.3rem}
+.feedback{color:#952c23;font-weight:700;margin-top:.75rem}
+.feedback:empty{display:none}
+.success{border-left:5px solid var(--orange);padding:1rem;background:white;font-weight:700}
+footer{background:var(--navy);color:white;padding:1.5rem 0}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+@media(max-width:740px){.hero-grid,.columns,.claim-wrap{grid-template-columns:1fr}.hero-grid{gap:2rem}.levels{grid-template-columns:1fr 1fr}}
+@media(max-width:460px){.levels,form .fields{grid-template-columns:1fr}.actions .button{width:100%}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="/" aria-label="Team Midlife Crisis home"><img class="logo" src="/assets/team-midlife-crisis.png" width="235" height="157" alt="Team Midlife Crisis"></a><a class="home" href="/">Team home</a></div></header>
+<div class="stripes" aria-hidden="true"></div>
+<main>
+<section class="hero" aria-labelledby="ride-title"><div class="wrap"><div class="reading">
+<p class="kicker">Solstice Ride update</p>
+<h1 id="ride-title">The December 12 Solstice Ride is postponed.</h1>
+<p class="lead">We won’t be gathering at Peterson Ridge on Saturday, December 12. Please don’t head to the trailhead for the ride.</p>
+<p>We’ll look for a dry spell and give the trails time to dry before picking a new date. Nothing is scheduled yet. Thanks to everyone who planned to come out.</p>
+</div></div></section>
+</main>
+<footer><div class="wrap"><strong>Team Midlife Crisis</strong><a href="/privacy">Privacy</a></div></footer>
+
+</body>
+</html>

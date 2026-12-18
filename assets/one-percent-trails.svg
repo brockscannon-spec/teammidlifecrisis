@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 144" role="img" aria-labelledby="title">
+  <title id="title">TMC · 1% goes to the trails</title>
+  <rect width="360" height="144" rx="14" fill="#14273d"/>
+  <path d="M24 113h104" stroke="#df4a3c" stroke-width="6"/>
+  <path d="M128 113h104" stroke="#f17b43" stroke-width="6"/>
+  <path d="M232 113h104" stroke="#f5bd44" stroke-width="6"/>
+  <g fill="#faf5e9" font-family="Arial, Helvetica, sans-serif" font-weight="700">
+    <text x="24" y="88" font-size="72">1%</text>
+    <text x="147" y="56" font-size="22">GOES TO</text>
+    <text x="147" y="85" font-size="25">THE TRAILS</text>
+  </g>
+</svg>
